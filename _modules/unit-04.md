@@ -12,7 +12,7 @@ NOV 19
 
 NOV 24
 : Case Study: RL in Robotics
-  : [Slides] (assets/pdfs/ESE3990_RL-Robotics.pdf)
+  : [Slides](assets/pdfs/ESE3990_RL-Robotics.pdf)
 
 NOV 26
 : **No Class**{: .label .label-purple} Thanksgiving :turkey:
